@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I would rather write a script once than click through the same portal steps for the tenth time. That's basically my whole approach to DevOps and DevSecOps — automate the boring stuff, and build security in from the start instead of patching it on afterwards.
+I would rather write a script once than click through the same portal steps for the tenth time. That's basically my whole approach to DevOps and DevSecOps, automate the boring stuff, and build security in from the start instead of patching it on afterwards.
 
 - 🚧 I'm currently working on automating Azure infrastructure and tightening up cloud security posture
 - 🌱 I'm currently learning DevOps and DevSecOps practices
