@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**ashc136/ashc136** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I would rather write a script once than click through the same portal steps for the tenth time. That's basically my whole approach to DevOps and DevSecOps — automate the boring stuff, and build security in from the start instead of patching it on afterwards.
 
-Here are some ideas to get you started:
+- 🚧 I'm currently working on automating Azure infrastructure and tightening up cloud security posture
+- 🌱 I'm currently learning DevOps and DevSecOps practices
+- 🤝 I'm looking to collaborate on Azure automation and security tooling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/ash136/)
+
+---
+
+### 📌 Pinned Projects
+
+| Repo | Description |
+|---|---|
+| 🔎 [**Azure-Storage-Security-Audit**](https://github.com/ashc136/Azure-Storage-Security-Audit) | Audit Azure Storage Accounts for security misconfigurations across all subscriptions |
+| ⚙️ [**PowerShell-Scripts**](https://github.com/ashc136/PowerShell-Scripts) | A collection of PowerShell scripts for Azure, Microsoft 365, and enterprise security administration |
+| 🧭 [**ConditionalAccess-NamingConvention**](https://github.com/ashc136/ConditionalAccess-NamingConvention) | A persona-based Conditional Access naming convention for Microsoft Entra ID |
