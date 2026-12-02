@@ -14,6 +14,7 @@ I would rather write a script once than click through the same portal steps for 
 
 | Repo | Description |
 |---|---|
+| 📊 [**azure-change-dashboard**](https://github.com/ashc136/azure-change-dashboard) | Azure Monitor Workbook showing every resource, access (RBAC, Entra ID, PIM) and health change across your tenant. Deploy to Azure in one click |
 | 🔎 [**Azure-Storage-Security-Audit**](https://github.com/ashc136/Azure-Storage-Security-Audit) | Audit Azure Storage Accounts for security misconfigurations across all subscriptions |
 | ⚙️ [**PowerShell-Scripts**](https://github.com/ashc136/PowerShell-Scripts) | A collection of PowerShell scripts for Azure, Microsoft 365, and enterprise security administration |
 | 🧭 [**ConditionalAccess-NamingConvention**](https://github.com/ashc136/ConditionalAccess-NamingConvention) | A persona-based Conditional Access naming convention for Microsoft Entra ID |
